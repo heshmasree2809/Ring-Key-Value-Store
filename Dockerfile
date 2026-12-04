@@ -4,7 +4,7 @@ ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
 WORKDIR /app
 
 # Standard library only: nothing to pip install.
-COPY ringkv ./ringkvv
+COPY ringkv ./ringkv
 
 RUN useradd --system --no-create-home ringkv \
     && mkdir /data && chown ringkv /data
