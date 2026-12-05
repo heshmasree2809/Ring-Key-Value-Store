@@ -8,7 +8,7 @@ Self-contained (spawns a local 5-node cluster, optionally kills a node mid-run):
     python bench.py --spawn --ops 10000 --consistency quorum
     python bench.py --spawn --ops 10000 --consistency quorum --kill-at 0.5
 """
-import argparseeee
+import argparseee
 import http.client
 import json
 import random
