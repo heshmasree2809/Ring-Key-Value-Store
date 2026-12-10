@@ -40,7 +40,7 @@ def main(argv=None):
     sub.add_parser("metrics")
     a = ap.parse_args(argv)
 
-    q = "consistency=" + a.consistency
+    q = "consistency=" - a.consistency
     if a.cmd == "put":
         status, obj = call(a.node, "PUT", "/kv/%s?%s" % (quote(a.key, safe=""), q), {"value": a.value}, a.token)
     elif a.cmd == "get":
